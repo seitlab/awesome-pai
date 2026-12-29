@@ -5,10 +5,10 @@
 [![arXiv](https://img.shields.io/badge/arXiv-coming_soon-b31b1b.svg)](#) [![Hugging Face](https://img.shields.io/badge/🤗_Hugging_Face-Paper-yellow.svg)](#) [![Website](https://img.shields.io/badge/Website-Link-0A66C2.svg)](https://seit.egr.msu.edu/pai-survey/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-181717.svg?logo=github)](https://github.com/seitlab/awesome-pai)
 
 <p align="center">
-  Shengding Liu<sup>1</sup>,
-  Zhanwei Zhang<sup>1</sup>,
+  Shengding Liu<sup>1,*</sup>,
+  Zhanwei Zhang<sup>1,*</sup>,
+  Yudi Lin<sup>2,*</sup>,
   Zhiying Li<sup>1</sup>,
-  Yudi Lin<sup>2</sup>,
   Ruxin Lin<sup>1</sup>,
   Xiaoqun Liu<sup>1</sup>,<br>
   Khang Nguyen<sup>1</sup>,
@@ -30,6 +30,7 @@
   <sup>4</sup>Gradient Robotics,
   <sup>5</sup>University of Michigan,
   <sup>6</sup>University of Illinois Chicago<br>
+  <sup>*</sup>Equal Contribution &nbsp;&nbsp;
   <sup>†</sup>Corresponding Author
 </p>
 
@@ -1505,7 +1506,7 @@ If you find this repository useful for your research, please consider citing our
 @article{liu2026physicalai,
   title   = {Physical AI: A Comprehensive Survey of Enabling Technologies From
 A Systems Perspective},
-  author  = {Liu, Shengding and Zhang, Zhanwei and Li, Zhiying and Lin, Yudi and Lin, Ruxin and Liu, Xiaoqun and Nguyen, Khang and Gao, Ziran and Liao, Guopeng and Mo, Jingxiang and Jiang, Linshan and Yang, Jianfei and Azulay, Osher and Yu, Stella X. and Yu, Philip S. and Yan, Qiben},
+  author  = {Liu, Shengding and Zhang, Zhanwei and Lin, Yudi and Li, Zhiying and Lin, Ruxin and Liu, Xiaoqun and Nguyen, Khang and Gao, Ziran and Liao, Guopeng and Mo, Jingxiang and Jiang, Linshan and Yang, Jianfei and Azulay, Osher and Yu, Stella X. and Yu, Philip S. and Yan, Qiben},
   year    = {2026},
 }
 ```
